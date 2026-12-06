@@ -1,44 +1,44 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-gladia",
-  "version": "1.3.2",
-  "releaseID": "weekly-upstream-20261129",
+  "version": "1.4.0",
+  "releaseID": "weekly-upstream-20261206",
   "source": {
-    "commit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
-    "baseCommit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
+    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
     "workingTree": false,
-    "inputsSHA256": "7b87daacc31cbe46864627971576e9bbc663756ee41617776d89e8f269e36151"
+    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.3.0"
+      "from": "1.9.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261129",
-      "notes": "Refresh the native request identity. Published runtime bundle differences are limited to the version stamp and package metadata. Declarations and exact test snapshots are unchanged. Reviewed npm @ai-sdk/gladia 3.0.84 to 3.0.86. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.",
-      "compatibility": "Source-compatible request identity refresh."
+      "id": "weekly-upstream-20261206",
+      "notes": "Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/gladia 3.0.89.",
+      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.3.0 to 1.9.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-gladia",
   "upstream": [
     {
       "name": "@ai-sdk/gladia",
-      "reviewedVersion": "3.0.86",
+      "reviewedVersion": "3.0.89",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.gladia`, `GladiaTranscriptionModel`, `GladiaProviderTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.gladia`, `GladiaTranscriptionModel`, `GladiaProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-Mksx7adiDN4tCxZOvmqVvthfDaFVD9cdWfgcpbynEEW6CilD4KcrVG4dTthUxFUzVfJzrgzA2K+Jcg1JoKBGfw==",
-      "sourceRef": "npm:@ai-sdk/gladia@3.0.86",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-JOkx7E9xXMqGLeU2WpLdA6oZpRddaMeXQ+S0WgpyWhjTkSWZstIOgyCrjgyW2Do0XQl0M2R6Z4SGKhFEVhxaSQ==",
+      "sourceRef": "npm:@ai-sdk/gladia@3.0.89",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ProviderV4",
         "TranscriptionModelV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -57,7 +57,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-gladia/Porting/map.json",
-      "sha256": "a1ed2f21b7f0df26e3058b5496850b7a26b00f1fe894ba0f6701867c8cb02ed4"
+      "sha256": "10001afecb5bc6d1de70388f3dab9ed7ffa08627aeffa16f5a19696530b877c4"
     },
     {
       "canonicalPath": "Packages/swift-ai-gladia/README.md",
@@ -69,11 +69,15 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-gladia/Sources/SwiftAIGladia/GladiaProvider.swift",
-      "sha256": "47e2ee5a0e9a7bf72e91913e3196603904bf8004c34b06fec4d810627ad25b0a"
+      "sha256": "82f3d6a1105e1fb7307189a2377f60a9af345ca93fa3d23a776d77ef643b1da2"
     },
     {
       "canonicalPath": "Packages/swift-ai-gladia/Sources/SwiftAIGladia/GladiaTranscriptionParsing.swift",
       "sha256": "e6a1ba9f8b381974ad6a0d2cab854c54e8ac54bd83bdf6605eb08409c7fd67c2"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-gladia/Sources/SwiftAIGladia/PublishedModelCapabilities.swift",
+      "sha256": "435147abfd0e461a43d2e0cdedc4ed67e96d156544c52ac2a859669f3ff4ab3b"
     },
     {
       "canonicalPath": "Packages/swift-ai-gladia/Tests/SwiftAIGladiaTests/FixtureDownloadTransport.swift",
@@ -81,7 +85,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-gladia/Tests/SwiftAIGladiaTests/GladiaProviderTests.swift",
-      "sha256": "5988f88dbfe64ae3a1a29265b6c5f0ba0f1cc69d1b658133ab01b894199ba235"
+      "sha256": "73ec9f44db8704cf6314fd9c59d18d55ba2c64f92a362817e2eb607c742fcb0c"
     },
     {
       "canonicalPath": "Packages/swift-ai-gladia/Tests/SwiftAIGladiaTests/GladiaTranscriptionSchemaAndLifecycleTests.swift",
@@ -93,7 +97,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-gladia/Tests/SwiftAIGladiaTests/GladiaUpstreamParityTests.swift",
-      "sha256": "629ed394bd9f5f067bd8d3a3c1eaec875e51986a05d4cdc2a47aa0b935177471"
+      "sha256": "a2fccd16c5e653226181d2dc7afc279b386680000547f462c6e06bef8971d7f8"
     },
     {
       "canonicalPath": "Packages/swift-ai-gladia/Tests/SwiftAIGladiaTests/TestSupport.swift",
@@ -105,7 +109,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-gladia/Tests/SwiftAIGladiaTests/Weekly20261108GladiaTests.swift",
-      "sha256": "1af67c814bb45819977f3a80115ce84f38b71493db5974f14688844930e15d89"
+      "sha256": "edcb7ebcf5bfc78e270f2b79708fba3eb8525ecc1ef0f6577c09f41bedc2d681"
     },
     {
       "canonicalPath": "Packages/swift-ai-gladia/Tests/SwiftAIGladiaTests/Weekly20261108ProviderSelectorCompatibilityTests.swift",

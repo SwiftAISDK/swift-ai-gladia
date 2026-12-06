@@ -20,7 +20,8 @@
     "sources": [
       "Sources/SwiftAIGladia/GladiaAudioModels.swift",
       "Sources/SwiftAIGladia/GladiaProvider.swift",
-      "Sources/SwiftAIGladia/GladiaTranscriptionParsing.swift"
+      "Sources/SwiftAIGladia/GladiaTranscriptionParsing.swift",
+      "Sources/SwiftAIGladia/PublishedModelCapabilities.swift"
     ],
     "tests": [
       "Tests/SwiftAIGladiaTests/FixtureDownloadTransport.swift",

@@ -3,19 +3,19 @@
   "packages": [
     {
       "name": "@ai-sdk/gladia",
-      "reviewedVersion": "3.0.86",
+      "reviewedVersion": "3.0.89",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.gladia`, `GladiaTranscriptionModel`, `GladiaProviderTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.gladia`, `GladiaTranscriptionModel`, `GladiaProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-Mksx7adiDN4tCxZOvmqVvthfDaFVD9cdWfgcpbynEEW6CilD4KcrVG4dTthUxFUzVfJzrgzA2K+Jcg1JoKBGfw==",
-      "sourceRef": "npm:@ai-sdk/gladia@3.0.86",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-JOkx7E9xXMqGLeU2WpLdA6oZpRddaMeXQ+S0WgpyWhjTkSWZstIOgyCrjgyW2Do0XQl0M2R6Z4SGKhFEVhxaSQ==",
+      "sourceRef": "npm:@ai-sdk/gladia@3.0.89",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ProviderV4",
         "TranscriptionModelV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ]
 }
