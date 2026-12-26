@@ -1,44 +1,44 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-gladia",
-  "version": "1.4.1",
-  "releaseID": "weekly-upstream-20261213",
+  "version": "1.4.2",
+  "releaseID": "weekly-upstream-20261226",
   "source": {
-    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
-    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "commit": "de4bb67254b318779294899983b4e5a98763f260",
+    "baseCommit": "de4bb67254b318779294899983b4e5a98763f260",
     "workingTree": false,
-    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
+    "inputsSHA256": "424cac97e85355c293be45c1bcdd3ef6a08b370de9a384694957c29e7a03ae53"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.9.0"
+      "from": "2.0.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261213",
-      "notes": "Refresh the @ai-sdk/gladia request identity to 3.0.93.",
-      "compatibility": "Both the User-Agent suffix and the default x-gladia-version change. Custom x-gladia-version overrides still take precedence."
+      "id": "weekly-upstream-20261226",
+      "notes": "Refresh @ai-sdk/gladia request identification.",
+      "compatibility": "Retain the existing Swift model interfaces. Requires SwiftAI core 2.0.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-gladia",
   "upstream": [
     {
       "name": "@ai-sdk/gladia",
-      "reviewedVersion": "3.0.93",
+      "reviewedVersion": "3.0.100",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.gladia`, `GladiaTranscriptionModel`, `GladiaProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-gladia/Porting/map.json and the package test suite. Matching-release comparison for 3.0.93 to 3.0.100.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-XlFtuu+fYncesduIiUlrZTkAzUcG6/aGFF5pAGRRfMbiL5pY5LP0ffEDJy8yAj1dX5iAvNYiNhV6CWmcJYWBWA==",
-      "sourceRef": "npm:@ai-sdk/gladia@3.0.93",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-6ytDreASCKsCsOgMTPPmloOP6sFDx8wwcJp0UHUTMT9CF1SblAF2RuCFY1peAiA1nuLwx8S9qK02prryihpTNw==",
+      "sourceRef": "npm:@ai-sdk/gladia@3.0.100",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ProviderV4",
         "TranscriptionModelV4"
       ],
-      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/gladia request identity to 3.0.93."
+      "contractReview": "The published runtime matches after normalizing the version, whitespace and comments. Refresh the request identity. TypeScript model option inference is specific to the upstream API."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -69,7 +69,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-gladia/Sources/SwiftAIGladia/GladiaProvider.swift",
-      "sha256": "2eb5bbba04c90fa69d5e7ace6f6decb75ed67cddf9e217197e19b2c0879a7cc6"
+      "sha256": "e2040c77b462c4356aa599357f07a5dee3c1241b3c1487e5c8453a477b698c6c"
     },
     {
       "canonicalPath": "Packages/swift-ai-gladia/Sources/SwiftAIGladia/GladiaTranscriptionParsing.swift",
@@ -85,7 +85,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-gladia/Tests/SwiftAIGladiaTests/GladiaProviderTests.swift",
-      "sha256": "bea6792064785c8c722652ef4724529676cb1fc09f1dd3c715e717633513131a"
+      "sha256": "0306b5bd099ea6169f42f825d72775c4c6b6d5128f060f3f05d85d9be7093548"
     },
     {
       "canonicalPath": "Packages/swift-ai-gladia/Tests/SwiftAIGladiaTests/GladiaTranscriptionSchemaAndLifecycleTests.swift",
@@ -97,7 +97,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-gladia/Tests/SwiftAIGladiaTests/GladiaUpstreamParityTests.swift",
-      "sha256": "b4616a1a55e8eca56375f689877b4c495eff980d6b3f1d352376913b12d5888f"
+      "sha256": "968e6ccbb0ff15fff8aa2fa05f9635751b18a6b0ea5a04dbeaf35081a3e96643"
     },
     {
       "canonicalPath": "Packages/swift-ai-gladia/Tests/SwiftAIGladiaTests/TestSupport.swift",
@@ -109,7 +109,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-gladia/Tests/SwiftAIGladiaTests/Weekly20261108GladiaTests.swift",
-      "sha256": "3723b2203f3fa97a645054077b59f555c6d8573591f0ef4fdcf945b057da96f8"
+      "sha256": "8826da48efc1a363b94b81a612ce8961de7b1faf37f05428c8893b6fb966f134"
     },
     {
       "canonicalPath": "Packages/swift-ai-gladia/Tests/SwiftAIGladiaTests/Weekly20261108ProviderSelectorCompatibilityTests.swift",
